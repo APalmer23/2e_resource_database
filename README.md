@@ -26,7 +26,7 @@
 * Every submission defaults to pending
 * Only approved submissions are visible to search
 * Resources cannot be edited by non-admin after submission
-* Every resource must have at least one category
+* Every resource must have one category which exists in Categories
 * Every resource must have a valid link or file
 
 ## Data Dictionary
