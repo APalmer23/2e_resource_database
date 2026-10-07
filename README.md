@@ -1,4 +1,4 @@
-# The purpose of this project is to provide a collaborative resource database for students, parents, and educators, to access vetted sources about Twice-Exceptionality (2e). Resources include accomodation strategies, identification and testing guidance, local support programs, and recommended reading.
+## A collaborative resource database for students, parents, and educators, to access vetted sources about Twice-Exceptionality (2e). Resources include accomodation strategies, identification and testing guidance, local support programs, and recommended reading.
 
 ## Use Cases
 * As a user, I need to be able to identify myself as a student, parent, or educator.
